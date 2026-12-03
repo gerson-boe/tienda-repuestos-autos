@@ -1,0 +1,65 @@
+/* frontend/src/styles/pastel-theme.css */
+:root {
+  --fondo-crema: #fff9f5;
+  --fondo-menta: #e6f8f2;
+  --fondo-lila: #f2ebff;
+  --coral-llamativo: #ff5964;
+  --turquesa-llamativo: #00a896;
+  --amarillo-llamativo: #ffb703;
+  --texto-oscuro: #1f2937;
+}
+
+body {
+  background-color: var(--fondo-crema);
+  color: var(--texto-oscuro);
+}
+
+/* Barra superior pastel con borde llamativo */
+.menu-pastel {
+  background: linear-gradient(90deg, #dff7f0 0%, #ede6ff 100%);
+  border-bottom: 3px solid var(--turquesa-llamativo);
+}
+
+/* Panel lateral pastel */
+.panel-filtros {
+  background-color: var(--fondo-lila);
+  border: 2px solid #d8c8ff;
+  border-radius: 16px;
+}
+
+/* Tarjetas de repuestos y accesorios */
+.tarjeta-producto {
+  background-color: #ffffff;
+  border: 2px solid var(--fondo-menta);
+  border-radius: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 168, 150, 0.16);
+}
+
+/* Botones y etiquetas llamativas */
+.btn-turquesa {
+  background-color: var(--turquesa-llamativo);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-turquesa:hover {
+  background-color: #028090;
+  color: #ffffff;
+}
+
+.badge-coral {
+  background-color: var(--coral-llamativo);
+  color: #ffffff;
+}
+
+.badge-amarillo {
+  background-color: var(--amarillo-llamativo);
+  color: #1f2937;
+  font-weight: 700;
+}
